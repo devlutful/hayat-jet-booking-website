@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hayat Jet Booking – Trusted international flight booking for Indian workers in UAE, Saudi Arabia, Qatar and across the Middle East. No credit card needed. Book via WhatsApp or call us." />
+  <meta name="keywords" content="international flight booking, flight booking for Indian workers, Middle East to India ticket booking, Dubai to Kerala flight, no credit card flight booking, WhatsApp flight booking" />
+  <title>Hayat Jet Booking – International Flights for Indian Workers in Middle East</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              900: '#0F172A',
+              800: '#1E293B',
+              700: '#334155',
+            },
+            emerald: {
+              500: '#10B981',
+              600: '#059669',
+              400: '#34D399',
+            }
+          },
+          fontFamily: {
+            poppins: ['Poppins', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * { font-family: 'Poppins', sans-serif; }
+
+    html { scroll-behavior: smooth; }
+
+    /* Subtle animated gradient hero background */
+    .hero-bg {
+      background: linear-gradient(135deg, #0F172A 0%, #1E293B 40%, #0d2741 70%, #0F172A 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-bg::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 20% 50%, rgba(16,185,129,0.12) 0%, transparent 60%),
+                  radial-gradient(ellipse at 80% 20%, rgba(16,185,129,0.08) 0%, transparent 50%);
+    }
+    /* Subtle dot-grid pattern */
+    .hero-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(circle, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    /* Animated plane on hero */
+    @keyframes flyAcross {
+      0%   { transform: translateX(-60px) translateY(10px); opacity: 0; }
+      5%   { opacity: 1; }
+      95%  { opacity: 1; }
+      100% { transform: translateX(calc(100vw + 60px)) translateY(-20px); opacity: 0; }
+    }
+    .plane-animate {
+      animation: flyAcross 12s ease-in-out infinite;
+      animation-delay: 2s;
+    }
+
+    /* Floating WhatsApp pulse */
+    @keyframes pulse-green {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(16,185,129,0.5); }
+      50%       { box-shadow: 0 0 0 14px rgba(16,185,129,0); }
+    }
+    .whatsapp-pulse { animation: pulse-green 2s infinite; }
+
+    /* Card hover lift */
+    .card-hover {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    }
+
+    /* Step number glowing accent */
+    .step-number {
+      background: linear-gradient(135deg, #10B981, #059669);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* Route card background animation */
+    .route-card {
+      background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+      transition: all 0.3s ease;
+    }
+    .route-card:hover {
+      background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 32px rgba(16,185,129,0.15);
+    }
+
+    /* Navbar scroll shadow */
+    .nav-scrolled { box-shadow: 0 2px 20px rgba(0,0,0,0.15); }
+
+    /* Mobile menu transition */
+    #mobile-menu {
+      transition: max-height 0.35s ease, opacity 0.3s ease;
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+    }
+    #mobile-menu.open {
+      max-height: 400px;
+      opacity: 1;
+    }
+
+    /* Testimonial quote decoration */
+    .testimonial-card::before {
+      content: '"';
+      font-size: 5rem;
+      line-height: 1;
+      color: #10B981;
+      opacity: 0.15;
+      position: absolute;
+      top: 0.25rem;
+      left: 1rem;
+      font-family: Georgia, serif;
+    }
+
+    /* Why choose us checkmark */
+    .check-icon {
+      flex-shrink: 0;
+      width: 22px;
+      height: 22px;
+      background: #10B981;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Section fade-in (CSS-only) */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .fade-up { animation: fadeUp 0.6s ease both; }
+
+    /* Smooth input focus */
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: #10B981 !important;
+      box-shadow: 0 0 0 3px rgba(16,185,129,0.15);
+    }
+  </style>
+</head>
+
+<body class="bg-white text-gray-800 antialiased">
+
+  <!-- =============================================
+       FLOATING BUTTONS
+       ============================================= -->
+
+  <!-- WhatsApp Floating Button (Bottom Right, All Screens) -->
+  <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20book%20a%20flight%20via%20Hayat%20Jet%20Booking."
+     target="_blank" rel="noopener noreferrer"
+     class="fixed bottom-6 right-4 z-50 flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-3 rounded-full shadow-2xl whatsapp-pulse transition-all duration-300 font-semibold text-sm"
+     aria-label="Chat on WhatsApp">
+    <!-- WhatsApp SVG Icon -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="white" viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.854L0 24l6.304-1.516A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.003-1.368l-.36-.214-3.737.979.997-3.648-.235-.374A9.817 9.817 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/>
+    </svg>
+    <span class="hidden sm:inline">WhatsApp Us</span>
+  </a>
+
+  <!-- Call Now Floating Button (Bottom Left, Mobile Only) -->
+  <a href="tel:+919999999999"
+     class="fixed bottom-6 left-4 z-50 flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white px-4 py-3 rounded-full shadow-2xl md:hidden transition-all duration-300 font-semibold text-sm"
+     aria-label="Call Now">
+    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="white" stroke-width="2">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+    </svg>
+    Call Now
+  </a>
+
+
+  <!-- =============================================
+       SECTION 1: STICKY HEADER / NAVBAR
+       ============================================= -->
+  <header id="navbar" class="sticky top-0 z-40 bg-navy-900 transition-shadow duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-18">
+
+        <!-- Logo -->
+        <a href="#home" class="flex items-center gap-2 group" aria-label="Hayat Jet Booking Home">
+          <div class="w-9 h-9 bg-emerald-500 rounded-lg flex items-center justify-center group-hover:bg-emerald-400 transition-colors">
+            <svg class="w-5 h-5 text-white" fill="white" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+            </svg>
+          </div>
+          <div>
+            <span class="text-white font-bold text-lg leading-none">Hayat Jet</span>
+            <span class="text-emerald-400 font-bold text-lg leading-none"> Booking</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-8" aria-label="Main navigation">
+          <a href="#home"      class="text-gray-300 hover:text-emerald-400 text-sm font-medium transition-colors duration-200">Home</a>
+          <a href="#services"  class="text-gray-300 hover:text-emerald-400 text-sm font-medium transition-colors duration-200">Services</a>
+          <a href="#how-it-works" class="text-gray-300 hover:text-emerald-400 text-sm font-medium transition-colors duration-200">How It Works</a>
+          <a href="#routes"    class="text-gray-300 hover:text-emerald-400 text-sm font-medium transition-colors duration-200">Routes</a>
+          <a href="#contact"   class="text-gray-300 hover:text-emerald-400 text-sm font-medium transition-colors duration-200">Contact</a>
+        </nav>
+
+        <!-- Desktop CTA -->
+        <div class="hidden lg:flex items-center gap-3">
+          <span class="text-gray-300 text-sm">📞 +91 99999 99999</span>
+          <a href="tel:+919999999999"
+             class="bg-emerald-500 hover:bg-emerald-600 text-white px-5 py-2 rounded-full font-semibold text-sm transition-all duration-200 shadow-md hover:shadow-emerald-500/30 hover:shadow-lg">
+            Call Now
+          </a>
+        </div>
+
+        <!-- Mobile: Phone + Hamburger -->
+        <div class="flex lg:hidden items-center gap-3">
+          <a href="tel:+919999999999" class="text-emerald-400 font-semibold text-sm">📞 Call</a>
+          <button id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false"
+                  class="text-white p-2 rounded-md hover:bg-navy-800 transition-colors">
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav id="mobile-menu" aria-label="Mobile navigation">
+        <div class="pb-4 flex flex-col gap-1">
+          <a href="#home"         onclick="closeMobileMenu()" class="block px-3 py-2.5 text-gray-300 hover:text-white hover:bg-navy-800 rounded-lg text-sm font-medium transition-colors">Home</a>
+          <a href="#services"     onclick="closeMobileMenu()" class="block px-3 py-2.5 text-gray-300 hover:text-white hover:bg-navy-800 rounded-lg text-sm font-medium transition-colors">Services</a>
+          <a href="#how-it-works" onclick="closeMobileMenu()" class="block px-3 py-2.5 text-gray-300 hover:text-white hover:bg-navy-800 rounded-lg text-sm font-medium transition-colors">How It Works</a>
+          <a href="#routes"       onclick="closeMobileMenu()" class="block px-3 py-2.5 text-gray-300 hover:text-white hover:bg-navy-800 rounded-lg text-sm font-medium transition-colors">Routes</a>
+          <a href="#contact"      onclick="closeMobileMenu()" class="block px-3 py-2.5 text-gray-300 hover:text-white hover:bg-navy-800 rounded-lg text-sm font-medium transition-colors">Contact</a>
+          <a href="tel:+919999999999" class="mt-2 bg-emerald-500 hover:bg-emerald-600 text-white px-4 py-3 rounded-xl text-sm font-semibold text-center transition-colors">
+            📞 Call +91 99999 99999
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- =============================================
+         SECTION 2: HERO
+         ============================================= -->
+    <section id="home" class="hero-bg relative min-h-screen flex items-center">
+      <!-- Animated plane -->
+      <div class="plane-animate absolute top-1/4 left-0 z-10 pointer-events-none" aria-hidden="true">
+        <svg class="w-10 h-10 opacity-30" viewBox="0 0 24 24" fill="#10B981">
+          <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+        </svg>
+      </div>
+
+      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
+        <div class="max-w-3xl">
+          <!-- Tag pill -->
+          <div class="inline-flex items-center gap-2 bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 px-4 py-1.5 rounded-full text-xs font-semibold tracking-wide uppercase mb-6 fade-up">
+            <span class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></span>
+            Middle East's Trusted Flight Partner
+          </div>
+
+          <!-- H1 – Only one on the page -->
+          <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-5 fade-up" style="animation-delay:0.1s">
+            Book International Flights Easily –
+            <span class="text-emerald-400"> No Credit Card Required</span>
+          </h1>
+
+          <p class="text-gray-300 text-base sm:text-lg lg:text-xl leading-relaxed mb-8 max-w-2xl fade-up" style="animation-delay:0.2s">
+            Trusted flight booking service for Indian workers in <strong class="text-white">UAE, Saudi Arabia, Qatar</strong> and across the Middle East. Pay via UPI or bank transfer and receive your e-ticket instantly.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap gap-4 mb-10 fade-up" style="animation-delay:0.3s">
+            <a href="tel:+919999999999"
+               class="flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white px-7 py-3.5 rounded-full font-bold text-base shadow-lg hover:shadow-emerald-500/40 hover:shadow-xl transition-all duration-300">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+              Call Now
+            </a>
+            <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20book%20a%20flight%20via%20Hayat%20Jet%20Booking."
+               target="_blank" rel="noopener noreferrer"
+               class="flex items-center gap-2 border-2 border-emerald-400 text-emerald-400 hover:bg-emerald-400 hover:text-white px-7 py-3.5 rounded-full font-bold text-base transition-all duration-300">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.854L0 24l6.304-1.516A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.003-1.368l-.36-.214-3.737.979.997-3.648-.235-.374A9.817 9.817 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/>
+              </svg>
+              WhatsApp Us
+            </a>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="flex flex-wrap gap-3 fade-up" style="animation-delay:0.4s">
+            <div class="flex items-center gap-1.5 bg-white/10 border border-white/15 text-white px-3 py-2 rounded-lg text-xs font-medium backdrop-blur-sm">
+              <svg class="w-4 h-4 text-emerald-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              100% Genuine Tickets
+            </div>
+            <div class="flex items-center gap-1.5 bg-white/10 border border-white/15 text-white px-3 py-2 rounded-lg text-xs font-medium backdrop-blur-sm">
+              <svg class="w-4 h-4 text-emerald-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clip-rule="evenodd"/></svg>
+              Instant Confirmation
+            </div>
+            <div class="flex items-center gap-1.5 bg-white/10 border border-white/15 text-white px-3 py-2 rounded-lg text-xs font-medium backdrop-blur-sm">
+              <svg class="w-4 h-4 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              Transparent Pricing
+            </div>
+            <div class="flex items-center gap-1.5 bg-white/10 border border-white/15 text-white px-3 py-2 rounded-lg text-xs font-medium backdrop-blur-sm">
+              <svg class="w-4 h-4 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/></svg>
+              Hindi / Malayalam / Tamil / Bengali
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Decorative bottom wave -->
+      <div class="absolute bottom-0 left-0 right-0 z-10" aria-hidden="true">
+        <svg viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M0 48h1440V16C1200 44 960 0 720 16 480 32 240 0 0 16V48z" fill="white"/>
+        </svg>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         SECTION 3: HOW IT WORKS
+         ============================================= -->
+    <section id="how-it-works" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-14">
+          <span class="text-emerald-500 font-semibold text-sm uppercase tracking-wider">Easy &amp; Simple</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Simple 4-Step Booking Process</h2>
+          <p class="text-gray-500 mt-3 max-w-xl mx-auto">No complicated forms, no credit card hassle. Just send us a message and we handle the rest.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+
+          <!-- Step 1 -->
+          <article class="relative bg-white border border-gray-100 rounded-2xl p-7 shadow-md card-hover text-center">
+            <div class="w-14 h-14 bg-emerald-50 rounded-2xl flex items-center justify-center mx-auto mb-4">
+              <svg class="w-7 h-7 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+              </svg>
+            </div>
+            <div class="text-5xl font-black step-number mb-2">01</div>
+            <h3 class="font-bold text-navy-900 text-lg mb-2">Send Travel Details on WhatsApp</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Share your travel date, destination, and passenger details with us on WhatsApp.</p>
+          </article>
+
+          <!-- Step 2 -->
+          <article class="relative bg-white border border-gray-100 rounded-2xl p-7 shadow-md card-hover text-center">
+            <div class="w-14 h-14 bg-emerald-50 rounded-2xl flex items-center justify-center mx-auto mb-4">
+              <svg class="w-7 h-7 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+              </svg>
+            </div>
+            <div class="text-5xl font-black step-number mb-2">02</div>
+            <h3 class="font-bold text-navy-900 text-lg mb-2">Receive Best Fare Options</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">We search across all airlines and send you the best available fares within minutes.</p>
+          </article>
+
+          <!-- Step 3 -->
+          <article class="relative bg-white border border-gray-100 rounded-2xl p-7 shadow-md card-hover text-center">
+            <div class="w-14 h-14 bg-emerald-50 rounded-2xl flex items-center justify-center mx-auto mb-4">
+              <svg class="w-7 h-7 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/>
+              </svg>
+            </div>
+            <div class="text-5xl font-black step-number mb-2">03</div>
+            <h3 class="font-bold text-navy-900 text-lg mb-2">Confirm & Pay via UPI or Bank Transfer</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Confirm your booking and pay securely via UPI, NEFT, IMPS, or direct bank transfer.</p>
+          </article>
+
+          <!-- Step 4 -->
+          <article class="relative bg-white border border-gray-100 rounded-2xl p-7 shadow-md card-hover text-center">
+            <div class="w-14 h-14 bg-emerald-50 rounded-2xl flex items-center justify-center mx-auto mb-4">
+              <svg class="w-7 h-7 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+              </svg>
+            </div>
+            <div class="text-5xl font-black step-number mb-2">04</div>
+            <h3 class="font-bold text-navy-900 text-lg mb-2">Get E-Ticket Instantly</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Receive your official e-ticket on WhatsApp or email immediately after payment confirmation.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         SECTION 4: SERVICES
+         ============================================= -->
+    <section id="services" class="py-20 lg:py-28 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-14">
+          <span class="text-emerald-500 font-semibold text-sm uppercase tracking-wider">What We Offer</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Our Services</h2>
+          <p class="text-gray-500 mt-3 max-w-xl mx-auto">Comprehensive flight booking solutions designed for Indian workers across the Gulf and Middle East.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Service 1 -->
+          <article class="bg-white rounded-2xl p-7 shadow-md card-hover border border-gray-100">
+            <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-bold text-navy-900 text-lg mb-2">International Flight Booking</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Book international flights from any Middle East country to India and back. We handle all major airlines and routes.</p>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="bg-white rounded-2xl p-7 shadow-md card-hover border border-gray-100">
+            <div class="w-12 h-12 bg-orange-50 rounded-xl flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+              </svg>
+            </div>
+            <h3 class="font-bold text-navy-900 text-lg mb-2">Last-Minute Tickets</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Need to fly urgently? We specialize in finding available seats on short notice with the best possible fares.</p>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="bg-white rounded-2xl p-7 shadow-md card-hover border border-gray-100">
+            <div class="w-12 h-12 bg-red-50 rounded-xl flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/>
+              </svg>
+            </div>
+            <h3 class="font-bold text-navy-900 text-lg mb-2">Emergency Travel Booking</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Family emergency back home? We prioritize emergency requests and get you booked on the fastest available flight.</p>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="bg-white rounded-2xl p-7 shadow-md card-hover border border-gray-100">
+            <div class="w-12 h-12 bg-purple-50 rounded-xl flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+              </svg>
+            </div>
+            <h3 class="font-bold text-navy-900 text-lg mb-2">Ticket Rescheduling Support</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Plans changed? We help you reschedule or modify your booking with minimal charges and hassle.</p>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="bg-white rounded-2xl p-7 shadow-md card-hover border border-gray-100">
+            <div class="w-12 h-12 bg-emerald-50 rounded-xl flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-emerald-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-bold text-navy-900 text-lg mb-2">Group Bookings</h3>
+            <p class="text-gray-500 text-sm leading-relaxed">Travelling with your entire team? We arrange group bookings at negotiated rates with coordinated seating.</p>
+          </article>
+
+          <!-- Service 6 – CTA Card -->
+          <article class="bg-navy-900 rounded-2xl p-7 shadow-md card-hover flex flex-col justify-between">
+            <div>
+              <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center mb-4">
+                <svg class="w-6 h-6 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/>
+                </svg>
+              </div>
+              <h3 class="font-bold text-white text-lg mb-2">Need a Custom Solution?</h3>
+              <p class="text-gray-400 text-sm leading-relaxed mb-5">We handle all kinds of travel requirements. Just reach out and we'll help you figure it out.</p>
+            </div>
+            <a href="https://wa.me/919999999999?text=Hi%2C%20I%20need%20help%20with%20a%20flight%20booking."
+               target="_blank" rel="noopener noreferrer"
+               class="block bg-emerald-500 hover:bg-emerald-400 text-white text-center py-3 rounded-xl font-semibold text-sm transition-colors">
+              Chat on WhatsApp →
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         SECTION 5: POPULAR ROUTES
+         ============================================= -->
+    <section id="routes" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-14">
+          <span class="text-emerald-500 font-semibold text-sm uppercase tracking-wider">Most Requested</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Popular Routes We Handle</h2>
+          <p class="text-gray-500 mt-3 max-w-xl mx-auto">These are the routes most frequently booked by our customers across the Gulf and Middle East.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+          <!-- Route cards -->
+          <div class="route-card rounded-2xl px-6 py-5 border border-gray-100 shadow-sm flex items-center gap-4">
+            <div class="text-3xl" aria-hidden="true">✈️</div>
+            <div>
+              <div class="font-bold text-navy-900 text-base">Dubai → Kerala</div>
+              <div class="text-gray-500 text-sm mt-0.5">UAE to South India</div>
+            </div>
+            <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20book%20Dubai%20to%20Kerala%20flight."
+               target="_blank" rel="noopener noreferrer"
+               class="ml-auto text-emerald-500 hover:text-emerald-600 font-semibold text-sm whitespace-nowrap transition-colors">
+              Book →
+            </a>
+          </div>
+
+          <div class="route-card rounded-2xl px-6 py-5 border border-gray-100 shadow-sm flex items-center gap-4">
+            <div class="text-3xl" aria-hidden="true">✈️</div>
+            <div>
+              <div class="font-bold text-navy-900 text-base">Riyadh → Mumbai</div>
+              <div class="text-gray-500 text-sm mt-0.5">Saudi Arabia to Maharashtra</div>
+            </div>
+            <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20book%20Riyadh%20to%20Mumbai%20flight."
+               target="_blank" rel="noopener noreferrer"
+               class="ml-auto text-emerald-500 hover:text-emerald-600 font-semibold text-sm whitespace-nowrap transition-colors">
+              Book →
+            </a>
+          </div>
+
+          <div class="route-card rounded-2xl px-6 py-5 border border-gray-100 shadow-sm flex items-center gap-4">
+            <div class="text-3xl" aria-hidden="true">✈️</div>
+            <div>
+              <div class="font-bold text-navy-900 text-base">Doha → Delhi</div>
+              <div class="text-gray-500 text-sm mt-0.5">Qatar to North India</div>
+            </div>
+            <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20book%20Doha%20to%20Delhi%20flight."
+               target="_blank" rel="noopener noreferrer"
+               class="ml-auto text-emerald-500 hover:text-emerald-600 font-semibold text-sm whitespace-nowrap transition-colors">
+              Book →
+            </a>
+          </div>
+
+          <div class="route-card rounded-2xl px-6 py-5 border border-gray-100 shadow-sm flex items-center gap-4">
+            <div class="text-3xl" aria-hidden="true">✈️</div>
+            <div>
+              <div class="font-bold text-navy-900 text-base">Abu Dhabi → Hyderabad</div>
+              <div class="text-gray-500 text-sm mt-0.5">UAE to Telangana</div>
+            </div>
+            <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20book%20Abu%20Dhabi%20to%20Hyderabad%20flight."
+               target="_blank" rel="noopener noreferrer"
+               class="ml-auto text-emerald-500 hover:text-emerald-600 font-semibold text-sm whitespace-nowrap transition-colors">
+              Book →
+            </a>
+          </div>
+
+          <div class="route-card rounded-2xl px-6 py-5 border border-gray-100 shadow-sm flex items-center gap-4">
+            <div class="text-3xl" aria-hidden="true">✈️</div>
+            <div>
+              <div class="font-bold text-navy-900 text-base">Jeddah → Kolkata</div>
+              <div class="text-gray-500 text-sm mt-0.5">Saudi Arabia to West Bengal</div>
+            </div>
+            <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20book%20Jeddah%20to%20Kolkata%20flight."
+               target="_blank" rel="noopener noreferrer"
+               class="ml-auto text-emerald-500 hover:text-emerald-600 font-semibold text-sm whitespace-nowrap transition-colors">
+              Book →
+            </a>
+          </div>
+
+          <div class="route-card rounded-2xl px-6 py-5 border border-gray-100 shadow-sm flex items-center gap-4">
+            <div class="text-3xl" aria-hidden="true">✈️</div>
+            <div>
+              <div class="font-bold text-navy-900 text-base">Kuwait → Chennai</div>
+              <div class="text-gray-500 text-sm mt-0.5">Kuwait to Tamil Nadu</div>
+            </div>
+            <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20book%20Kuwait%20to%20Chennai%20flight."
+               target="_blank" rel="noopener noreferrer"
+               class="ml-auto text-emerald-500 hover:text-emerald-600 font-semibold text-sm whitespace-nowrap transition-colors">
+              Book →
+            </a>
+          </div>
+
+        </div>
+
+        <p class="text-center text-gray-400 text-sm mt-8">
+          Don't see your route? <a href="https://wa.me/919999999999" class="text-emerald-500 font-semibold hover:underline" target="_blank" rel="noopener noreferrer">WhatsApp us</a> – we handle all international routes.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         SECTION 6: WHY CHOOSE US
+         ============================================= -->
+    <section class="py-20 lg:py-28 bg-navy-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-14">
+          <span class="text-emerald-400 font-semibold text-sm uppercase tracking-wider">Our Promise</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Why Choose Hayat Jet Booking?</h2>
+          <p class="text-gray-400 mt-3 max-w-xl mx-auto">Thousands of Indian workers across the Gulf trust us for their travel needs. Here's why.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <div class="flex items-start gap-4 bg-white/5 border border-white/10 rounded-2xl p-6 card-hover">
+            <div class="check-icon mt-0.5">
+              <svg class="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <div>
+              <h3 class="text-white font-bold text-base mb-1">No Hidden Charges</h3>
+              <p class="text-gray-400 text-sm">The price we quote is the price you pay. No surprise fees at the end.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 bg-white/5 border border-white/10 rounded-2xl p-6 card-hover">
+            <div class="check-icon mt-0.5">
+              <svg class="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <div>
+              <h3 class="text-white font-bold text-base mb-1">Personalized Assistance</h3>
+              <p class="text-gray-400 text-sm">Talk to a real person in your language – Hindi, Malayalam, Tamil, or Bengali.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 bg-white/5 border border-white/10 rounded-2xl p-6 card-hover">
+            <div class="check-icon mt-0.5">
+              <svg class="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <div>
+              <h3 class="text-white font-bold text-base mb-1">Fast Response</h3>
+              <p class="text-gray-400 text-sm">We respond within minutes on WhatsApp. No waiting, no hold music.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 bg-white/5 border border-white/10 rounded-2xl p-6 card-hover">
+            <div class="check-icon mt-0.5">
+              <svg class="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <div>
+              <h3 class="text-white font-bold text-base mb-1">Trusted by Indian Workers</h3>
+              <p class="text-gray-400 text-sm">Serving thousands of workers across UAE, Saudi, Qatar, Kuwait and more.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 bg-white/5 border border-white/10 rounded-2xl p-6 card-hover">
+            <div class="check-icon mt-0.5">
+              <svg class="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <div>
+              <h3 class="text-white font-bold text-base mb-1">Transparent Pricing</h3>
+              <p class="text-gray-400 text-sm">Compare our prices – we consistently offer fair, competitive fares without gimmicks.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 bg-white/5 border border-white/10 rounded-2xl p-6 card-hover">
+            <div class="check-icon mt-0.5">
+              <svg class="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+            </div>
+            <div>
+              <h3 class="text-white font-bold text-base mb-1">Reliable Support</h3>
+              <p class="text-gray-400 text-sm">Available 7 days a week. We're here before, during, and after your journey.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         SECTION 7: TESTIMONIALS
+         ============================================= -->
+    <section class="py-20 lg:py-28 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-14">
+          <span class="text-emerald-500 font-semibold text-sm uppercase tracking-wider">Customer Reviews</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">What Our Customers Say</h2>
+          <p class="text-gray-500 mt-3">Real feedback from Indian workers we've helped fly home.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <!-- Testimonial 1 -->
+          <article class="relative bg-white rounded-2xl p-7 shadow-lg border border-gray-100 card-hover testimonial-card overflow-hidden">
+            <div class="flex items-center gap-3 mb-4 relative z-10">
+              <div class="w-12 h-12 bg-gradient-to-br from-emerald-400 to-emerald-600 rounded-full flex items-center justify-center text-white font-bold text-lg">R</div>
+              <div>
+                <div class="font-bold text-navy-900">Ravi Kumar</div>
+                <div class="text-gray-400 text-sm">Dubai, UAE</div>
+              </div>
+              <div class="ml-auto flex text-yellow-400 text-sm" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="text-gray-600 text-sm leading-relaxed relative z-10">
+              "Booked my Kerala ticket through Hayat Jet at the last minute. Within 20 minutes I had my e-ticket on WhatsApp. Excellent service and very transparent pricing. Highly recommended for Gulf workers!"
+            </p>
+          </article>
+
+          <!-- Testimonial 2 -->
+          <article class="relative bg-white rounded-2xl p-7 shadow-lg border border-gray-100 card-hover testimonial-card overflow-hidden">
+            <div class="flex items-center gap-3 mb-4 relative z-10">
+              <div class="w-12 h-12 bg-gradient-to-br from-blue-400 to-blue-600 rounded-full flex items-center justify-center text-white font-bold text-lg">A</div>
+              <div>
+                <div class="font-bold text-navy-900">Arjun Nair</div>
+                <div class="text-gray-400 text-sm">Riyadh, Saudi Arabia</div>
+              </div>
+              <div class="ml-auto flex text-yellow-400 text-sm" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="text-gray-600 text-sm leading-relaxed relative z-10">
+              "Main credit card nahi hone ke karan flight book karna mushkil tha. Hayat Jet ne UPI se payment ka option diya aur seedha WhatsApp par ticket bheja. Bahut achha service hai!"
+            </p>
+          </article>
+
+          <!-- Testimonial 3 -->
+          <article class="relative bg-white rounded-2xl p-7 shadow-lg border border-gray-100 card-hover testimonial-card overflow-hidden">
+            <div class="flex items-center gap-3 mb-4 relative z-10">
+              <div class="w-12 h-12 bg-gradient-to-br from-purple-400 to-purple-600 rounded-full flex items-center justify-center text-white font-bold text-lg">M</div>
+              <div>
+                <div class="font-bold text-navy-900">Mohammed Shafiq</div>
+                <div class="text-gray-400 text-sm">Doha, Qatar</div>
+              </div>
+              <div class="ml-auto flex text-yellow-400 text-sm" aria-label="5 stars">★★★★★</div>
+            </div>
+            <p class="text-gray-600 text-sm leading-relaxed relative z-10">
+              "My father was hospitalised in India and I needed an emergency ticket. Hayat Jet team responded immediately and got me booked on the next available flight. Forever grateful to this team."
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =============================================
+         SECTION 8: CONTACT FORM
+         ============================================= -->
+    <section id="contact" class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="text-center mb-14">
+          <span class="text-emerald-500 font-semibold text-sm uppercase tracking-wider">Book Now</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-2">Get the Best Fare Now</h2>
+          <p class="text-gray-500 mt-3">Fill the form below and we'll reply on WhatsApp with the best available fares within minutes.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-5 gap-10 items-start">
+
+          <!-- Contact Form -->
+          <div class="lg:col-span-3">
+            <form id="booking-form" class="bg-white border border-gray-100 rounded-2xl p-8 shadow-lg" onsubmit="sendToWhatsApp(event)">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5">
+
+                <div>
+                  <label for="name" class="block text-sm font-semibold text-gray-700 mb-1.5">Full Name *</label>
+                  <input type="text" id="name" name="name" required placeholder="Your full name"
+                    class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-800 placeholder-gray-400 transition-all duration-200" />
+                </div>
+
+                <div>
+                  <label for="whatsapp" class="block text-sm font-semibold text-gray-700 mb-1.5">WhatsApp Number *</label>
+                  <input type="tel" id="whatsapp" name="whatsapp" required placeholder="+91 or country code"
+                    class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-800 placeholder-gray-400 transition-all duration-200" />
+                </div>
+
+                <div>
+                  <label for="from" class="block text-sm font-semibold text-gray-700 mb-1.5">Travelling From *</label>
+                  <input type="text" id="from" name="from" required placeholder="e.g. Dubai, UAE"
+                    class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-800 placeholder-gray-400 transition-all duration-200" />
+                </div>
+
+                <div>
+                  <label for="to" class="block text-sm font-semibold text-gray-700 mb-1.5">Travelling To *</label>
+                  <input type="text" id="to" name="to" required placeholder="e.g. Kochi, Kerala"
+                    class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-800 placeholder-gray-400 transition-all duration-200" />
+                </div>
+
+                <div>
+                  <label for="date" class="block text-sm font-semibold text-gray-700 mb-1.5">Travel Date *</label>
+                  <input type="date" id="date" name="date" required
+                    class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-800 transition-all duration-200" />
+                </div>
+
+                <div>
+                  <label for="passengers" class="block text-sm font-semibold text-gray-700 mb-1.5">No. of Passengers</label>
+                  <select id="passengers" name="passengers"
+                    class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-800 transition-all duration-200 bg-white">
+                    <option value="1">1 Passenger</option>
+                    <option value="2">2 Passengers</option>
+                    <option value="3">3 Passengers</option>
+                    <option value="4">4 Passengers</option>
+                    <option value="5+">5+ Passengers</option>
+                  </select>
+                </div>
+
+              </div>
+
+              <div class="mb-6">
+                <label for="message" class="block text-sm font-semibold text-gray-700 mb-1.5">Additional Message</label>
+                <textarea id="message" name="message" rows="3" placeholder="Any special requirements, return flight info, etc."
+                  class="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm text-gray-800 placeholder-gray-400 resize-none transition-all duration-200"></textarea>
+              </div>
+
+              <button type="submit"
+                class="w-full bg-emerald-500 hover:bg-emerald-600 text-white py-4 rounded-xl font-bold text-base shadow-lg hover:shadow-emerald-500/30 hover:shadow-xl transition-all duration-300 flex items-center justify-center gap-2">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.854L0 24l6.304-1.516A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.003-1.368l-.36-.214-3.737.979.997-3.648-.235-.374A9.817 9.817 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/>
+                </svg>
+                Send via WhatsApp
+              </button>
+              <p class="text-center text-gray-400 text-xs mt-3">This will open WhatsApp with your details pre-filled. We'll respond within minutes!</p>
+            </form>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="lg:col-span-2 flex flex-col gap-5">
+
+            <!-- Phone -->
+            <div class="bg-navy-900 rounded-2xl p-6 text-white card-hover">
+              <div class="flex items-center gap-4 mb-3">
+                <div class="w-11 h-11 bg-emerald-500 rounded-xl flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                </div>
+                <div>
+                  <div class="text-gray-400 text-xs font-medium uppercase tracking-wider">Call Us</div>
+                  <a href="tel:+919999999999" class="text-white font-bold text-lg hover:text-emerald-400 transition-colors">+91 99999 99999</a>
+                </div>
+              </div>
+              <p class="text-gray-400 text-sm">Available 7 days a week, morning to night.</p>
+            </div>
+
+            <!-- WhatsApp -->
+            <div class="bg-emerald-500 rounded-2xl p-6 text-white card-hover">
+              <div class="flex items-center gap-4 mb-3">
+                <div class="w-11 h-11 bg-white/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.854L0 24l6.304-1.516A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.003-1.368l-.36-.214-3.737.979.997-3.648-.235-.374A9.817 9.817 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+                </div>
+                <div>
+                  <div class="text-green-100 text-xs font-medium uppercase tracking-wider">WhatsApp</div>
+                  <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" class="text-white font-bold text-lg hover:text-green-100 transition-colors">+91 99999 99999</a>
+                </div>
+              </div>
+              <p class="text-green-100 text-sm">Message us anytime for instant fare quotes.</p>
+            </div>
+
+            <!-- Email -->
+            <div class="bg-gray-50 border border-gray-100 rounded-2xl p-6 card-hover">
+              <div class="flex items-center gap-4 mb-2">
+                <div class="w-11 h-11 bg-blue-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                </div>
+                <div>
+                  <div class="text-gray-400 text-xs font-medium uppercase tracking-wider">Email</div>
+                  <a href="mailto:bookings@hayatjet.com" class="text-navy-900 font-bold text-base hover:text-emerald-500 transition-colors">bookings@hayatjet.com</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Office -->
+            <div class="bg-gray-50 border border-gray-100 rounded-2xl p-6 card-hover">
+              <div class="flex items-start gap-4">
+                <div class="w-11 h-11 bg-orange-100 rounded-xl flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <svg class="w-5 h-5 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <div>
+                  <div class="text-gray-400 text-xs font-medium uppercase tracking-wider mb-1">Office (India)</div>
+                  <p class="text-navy-900 font-semibold text-sm leading-relaxed">Hayat Jet Booking<br/>Travel House, MG Road<br/>Kochi, Kerala – 682016</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- =============================================
+       SECTION 9: FOOTER
+       ============================================= -->
+  <footer class="bg-navy-900 text-gray-400 pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+
+        <!-- Brand -->
+        <div class="lg:col-span-2">
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-9 h-9 bg-emerald-500 rounded-lg flex items-center justify-center">
+              <svg class="w-5 h-5 text-white" fill="white" viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg>
+            </div>
+            <div>
+              <span class="text-white font-bold text-lg leading-none">Hayat Jet</span>
+              <span class="text-emerald-400 font-bold text-lg leading-none"> Booking</span>
+            </div>
+          </div>
+          <p class="text-sm leading-relaxed max-w-xs mb-5">
+            Trusted international flight booking for Indian workers across the Gulf and Middle East. No credit card needed. Fast, transparent, and reliable.
+          </p>
+          <!-- Social placeholders -->
+          <div class="flex gap-3">
+            <a href="#" aria-label="Facebook" class="w-9 h-9 bg-white/10 hover:bg-emerald-500 rounded-lg flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="w-9 h-9 bg-white/10 hover:bg-emerald-500 rounded-lg flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-9 h-9 bg-white/10 hover:bg-emerald-500 rounded-lg flex items-center justify-center transition-colors">
+              <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.854L0 24l6.304-1.516A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.003-1.368l-.36-.214-3.737.979.997-3.648-.235-.374A9.817 9.817 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h3 class="text-white font-bold text-sm uppercase tracking-wider mb-5">Quick Links</h3>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#home"         class="hover:text-emerald-400 transition-colors">Home</a></li>
+            <li><a href="#services"     class="hover:text-emerald-400 transition-colors">Services</a></li>
+            <li><a href="#how-it-works" class="hover:text-emerald-400 transition-colors">How It Works</a></li>
+            <li><a href="#routes"       class="hover:text-emerald-400 transition-colors">Popular Routes</a></li>
+            <li><a href="#contact"      class="hover:text-emerald-400 transition-colors">Contact Us</a></li>
+            <li><a href="#"             class="hover:text-emerald-400 transition-colors">Privacy Policy</a></li>
+            <li><a href="#"             class="hover:text-emerald-400 transition-colors">Terms &amp; Conditions</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h3 class="text-white font-bold text-sm uppercase tracking-wider mb-5">Contact Info</h3>
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-emerald-400 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+              <a href="tel:+919999999999" class="hover:text-emerald-400 transition-colors">+91 99999 99999</a>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-emerald-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.122 1.532 5.854L0 24l6.304-1.516A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.817 9.817 0 01-5.003-1.368l-.36-.214-3.737.979.997-3.648-.235-.374A9.817 9.817 0 012.182 12C2.182 6.57 6.57 2.182 12 2.182S21.818 6.57 21.818 12 17.43 21.818 12 21.818z"/></svg>
+              <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">+91 99999 99999 (WhatsApp)</a>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-emerald-400 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              <a href="mailto:bookings@hayatjet.com" class="hover:text-emerald-400 transition-colors break-all">bookings@hayatjet.com</a>
+            </li>
+            <li class="flex items-start gap-3">
+              <svg class="w-4 h-4 text-emerald-400 mt-0.5 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <span>MG Road, Kochi, Kerala – 682016, India</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Divider -->
+      <div class="border-t border-white/10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+        <p>© 2025 Hayat Jet Booking. All rights reserved.</p>
+        <div class="flex gap-5">
+          <a href="#" class="hover:text-emerald-400 transition-colors">Privacy Policy</a>
+          <a href="#" class="hover:text-emerald-400 transition-colors">Terms &amp; Conditions</a>
+          <a href="#" class="hover:text-emerald-400 transition-colors">Refund Policy</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- =============================================
+       JAVASCRIPT (Minimal)
+       ============================================= -->
+  <script>
+    // ── Mobile menu toggle ──
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const openIcon   = document.getElementById('menu-icon-open');
+    const closeIcon  = document.getElementById('menu-icon-close');
+
+    hamburger.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      hamburger.setAttribute('aria-expanded', isOpen);
+      openIcon.classList.toggle('hidden', isOpen);
+      closeIcon.classList.toggle('hidden', !isOpen);
+    });
+
+    function closeMobileMenu() {
+      mobileMenu.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      openIcon.classList.remove('hidden');
+      closeIcon.classList.add('hidden');
+    }
+
+    // ── Navbar shadow on scroll ──
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('nav-scrolled', window.scrollY > 10);
+    }, { passive: true });
+
+    // ── Contact form → WhatsApp redirect ──
+    function sendToWhatsApp(e) {
+      e.preventDefault();
+      const name       = document.getElementById('name').value.trim();
+      const whatsapp   = document.getElementById('whatsapp').value.trim();
+      const from       = document.getElementById('from').value.trim();
+      const to         = document.getElementById('to').value.trim();
+      const date       = document.getElementById('date').value;
+      const passengers = document.getElementById('passengers').value;
+      const message    = document.getElementById('message').value.trim();
+
+      const text = `Hi Hayat Jet Booking! I want to enquire about a flight.
+
+👤 Name: ${name}
+📱 WhatsApp: ${whatsapp}
+✈️ From: ${from}
+🛬 To: ${to}
+📅 Date: ${date}
+👥 Passengers: ${passengers}
+💬 Message: ${message || 'N/A'}
+
+Please share the best available fares. Thank you!`;
+
+      const encoded = encodeURIComponent(text);
+      window.open(`https://wa.me/919999999999?text=${encoded}`, '_blank');
+    }
+  </script>
+
+</body>
+</html>
